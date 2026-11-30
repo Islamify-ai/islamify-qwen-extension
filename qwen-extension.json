@@ -1,0 +1,13 @@
+{
+  "name": "islamify",
+  "version": "1.0.0",
+  "description": "Verified Qur'an (Uthmani + 9 translations), Medina Mushaf pages, Hifz helpers, 10 classical Hadith collections & 4,900+ scholarly works via Islamify.ai MCP.",
+  "author": "EMAD gUG (Islamify.ai)",
+  "homepage": "https://islamify.ai/mcp-api",
+  "license": "MIT",
+  "mcpServers": {
+    "islamify": {
+      "httpUrl": "https://mcp.islamify.ai/mcp"
+    }
+  }
+}

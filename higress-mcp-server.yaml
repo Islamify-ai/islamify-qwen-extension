@@ -1,0 +1,21 @@
+# Higress MCP Marketplace (https://mcp.higress.ai) Server Descriptor
+name: islamify
+title: Islamify.ai
+version: "1.0.0"
+provider: EMAD gUG (haftungsbeschränkt)
+homepage: https://islamify.ai/mcp-api
+documentation: https://platform.islamify.ai/llms.txt
+icon: https://platform.islamify.ai/static/img/icon-512.png
+description: >-
+  Verified Qur'an (Uthmani + 9 translations), Medina Mushaf pages (1-604),
+  Hifz Mutashabihat helpers, 10 classical Hadith collections, 4,900+ scholarly
+  works, and quote verification.
+transport:
+  type: streamable-http
+  url: https://mcp.islamify.ai/mcp
+auth:
+  type: oauth2
+  protected_resource_metadata: https://mcp.islamify.ai/.well-known/oauth-protected-resource
+  bearer_api_key_supported: true
+privacy_policy: https://platform.islamify.ai/privacy
+terms_of_use: https://platform.islamify.ai/terms
