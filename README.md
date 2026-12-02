@@ -10,7 +10,7 @@ Connects Qwen directly to verified Islamic primary sources:
 - **4,900+ Classical Scholarly Works** with volume & page citations
 - **Quote Verification** against primary sources
 
-Includes **25 free daily lookups** plus automatic access to your active Islamify.ai subscription or prepaid API credits.
+Works directly with your active Islamify.ai subscription (up to 1,000 included daily source lookups and 50% more answers for the same budget than standalone credits) or prepaid API credits from [platform.islamify.ai](https://platform.islamify.ai).
 
 ## Install in Qwen Code CLI (1 Command)
 
